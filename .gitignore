@@ -1,0 +1,75 @@
+# ====================
+# Visual Studio / .NET
+# ====================
+
+# Build results
+bin/
+obj/
+out/
+
+# User-specific files
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+# Visual Studio Code workspace settings
+.vscode/
+
+# Visual Studio temporary files
+*.vs/
+
+# Rider
+.idea/
+
+# Dotnet publish folder
+publish/
+
+# NuGet
+*.nupkg
+*.snupkg
+.nuget/
+
+# Packages folder (for NuGet)
+packages/
+
+# Resharper
+_ReSharper*/
+*.DotSettings.user
+
+# ====================
+# Node / React
+# ====================
+
+# Node modules
+node_modules/
+
+# Build output
+build/
+dist/
+
+# Environment variables
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Misc
+.DS_Store
+*.log
+
+# ====================
+# Others
+# ====================
+
+# JetBrains Rider
+.idea/
+
+# Mac system files
+.DS_Store
