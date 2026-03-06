@@ -9,7 +9,6 @@ public static class DbInitializer
         UserManager<ApplicationUser> userManager,
         RoleManager<IdentityRole> roleManager)
     {
-        // 1️⃣ Створюємо ролі
         var roles = new[] { "Admin", "User" };
         foreach (var role in roles)
         {
@@ -17,7 +16,6 @@ public static class DbInitializer
                 await roleManager.CreateAsync(new IdentityRole(role));
         }
 
-        // 2️⃣ Створюємо Admin, якщо його ще нема
         var adminEmail = "admin@testinforce.local";
         var adminUser = await userManager.FindByEmailAsync(adminEmail);
 
@@ -32,7 +30,7 @@ public static class DbInitializer
                 CreatedAt = DateTime.UtcNow
             };
 
-            var result = await userManager.CreateAsync(adminUser, "Admin123!"); // можна змінити пароль
+            var result = await userManager.CreateAsync(adminUser, "Admin123!"); 
             if (result.Succeeded)
             {
                 await userManager.AddToRoleAsync(adminUser, "Admin");
